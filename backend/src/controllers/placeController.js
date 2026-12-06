@@ -1,6 +1,8 @@
 const supabase = require("../config/supabaseClient");
 const { findOptimalZones } = require("./findOptimalZones");
-
+function patchProofTest(value) {
+    return value * 2;
+}
 // Facility mapping
 const FACILITY_TYPE_MAP = {
 	Hospital: ["hospital", "clinic", "blood_bank"],
